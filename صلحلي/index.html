@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صلحلي - خدمات الصيانة المنزلية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- الهيدر -->
+        <header>
+            <div class="header-top">
+                <div class="logo">
+                    <span class="logo-icon">🔧</span>
+                    <span class="logo-text">صلحلي</span>
+                </div>
+                <div class="header-contact">
+                    <span class="phone">📞 0123-456-7890</span>
+                    <span class="hours">⏰ 24/7</span>
+                </div>
+            </div>
+            <div class="tagline">خدمات الصيانة المنزلية المتكاملة</div>
+        </header>
+
+        <!-- القائمة -->
+        <nav>
+            <a href="#home" class="nav-link active">🏠 الرئيسية</a>
+            <a href="#services" class="nav-link">🛠️ خدماتنا</a>
+            <a href="#order" class="nav-link">📝 طلب خدمة</a>
+            <a href="#contact" class="nav-link">📞 اتصل بنا</a>
+            <a href="admin.html" class="nav-link admin-link">👑 لوحة التحكم</a>
+        </nav>
+
+        <!-- القسم الرئيسي -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">نصلح كل شيء في <span class="highlight">منزلك</span>!</h1>
+                <p class="hero-subtitle">كهرباء ⚡ | سباكة 🚰 | أجهزة منزلية 🏠 | تكييفات ❄️</p>
+                <div class="hero-features">
+                    <span class="feature">🔧 فنيون معتمدون</span>
+                    <span class="feature">💰 أسعار مناسبة</span>
+                    <span class="feature">⚡ خدمة سريعة</span>
+                    <span class="feature">🛡️ ضمان على العمل</span>
+                </div>
+                <button class="cta-button" onclick="scrollToOrder()">
+                    📲 اطلب خدمة الآن
+                </button>
+            </div>
+        </section>
+
+        <!-- خدماتنا -->
+        <section class="services-section" id="services">
+            <h2 class="section-title">🔧 خدماتنا المتكاملة</h2>
+            <div class="services-grid">
+                <!-- خدمة الكهرباء -->
+                <div class="service-card electric">
+                    <div class="service-header">
+                        <div class="service-icon">⚡</div>
+                        <h3 class="service-title">الصيانة الكهربائية</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>✓ إصلاح الأعطال الكهربائية</li>
+                        <li>✓ تركيب اللمبات والثريات</li>
+                        <li>✓ تركيب الكاميرات والأنتركم</li>
+                        <li>✓ تصليح دوائر الإنارة</li>
+                        <li>✓ تركيب الألواح الشمسية</li>
+                    </ul>
+                    <div class="service-price">بدأ من 150 جنيه</div>
+                </div>
+
+                <!-- خدمة السباكة -->
+                <div class="service-card plumbing">
+                    <div class="service-header">
+                        <div class="service-icon">🚰</div>
+                        <h3 class="service-title">الصيانة الصحية</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>✓ إصلاح تسربات المياه</li>
+                        <li>✓ تركيب الحنفيات والخلاطات</li>
+                        <li>✓ تنظيف البالوعات</li>
+                        <li>✓ إصلاح خزانات المياه</li>
+                        <li>✓ تركيب سخانات المياه</li>
+                    </ul>
+                    <div class="service-price">بدأ من 200 جنيه</div>
+                </div>
+
+                <!-- خدمة الأجهزة -->
+                <div class="service-card appliances">
+                    <div class="service-header">
+                        <div class="service-icon">🏠</div>
+                        <h3 class="service-title">صيانة الأجهزة</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>✓ صيانة الثلاجات والفريزر</li>
+                        <li>✓ إصلاح الغسالات الأتوماتيك</li>
+                        <li>✓ صيانة المكيفات والمراوح</li>
+                        <li>✓ إصلاح الأفران والمايكروويف</li>
+                        <li>✓ صيانة السخانات الكهربائية</li>
+                    </ul>
+                    <div class="service-price">بدأ من 250 جنيه</div>
+                </div>
+
+                <!-- خدمات إضافية -->
+                <div class="service-card other">
+                    <div class="service-header">
+                        <div class="service-icon">🔨</div>
+                        <h3 class="service-title">خدمات أخرى</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>✓ نجارة ودهانات</li>
+                        <li>✓ تركيب ستائر</li>
+                        <li>✓ نظافة خزانات مياه</li>
+                        <li>✓ تركيب باركيه وسيراميك</li>
+                        <li>✓ صيانة الأثاث</li>
+                    </ul>
+                    <div class="service-price">بدأ من 300 جنيه</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- طلب الخدمة -->
+        <section class="order-section" id="order">
+            <h2 class="section-title">📝 اطلب خدمة الآن</h2>
+            <div class="order-container">
+                <!-- رسالة النجاح/الخطأ -->
+                <div id="formMessage" class="message hidden"></div>
+
+                <!-- نموذج الطلب -->
+                <form id="serviceForm" class="service-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">👤 الاسم الكامل *</label>
+                            <input type="text" id="fullName" required placeholder="أدخل اسمك الثلاثي">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">📞 رقم الهاتف *</label>
+                            <input type="tel" id="phone" required placeholder="مثال: 01012345678">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="serviceType">🛠️ نوع الخدمة *</label>
+                            <select id="serviceType" required>
+                                <option value="">-- اختر الخدمة --</option>
+                                <option value="كهرباء">⚡ صيانة كهربائية</option>
+                                <option value="سباكة">🚰 صيانة سباكة</option>
+                                <option value="أجهزة">🏠 صيانة أجهزة</option>
+                                <option value="تكييف">❄️ صيانة تكييفات</option>
+                                <option value="نجارة">🔨 نجارة ودهانات</option>
+                                <option value="أخرى">🔧 خدمة أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city">🏙️ المدينة *</label>
+                            <select id="city" required>
+                                <option value="">-- اختر المدينة --</option>
+                                <option value="القاهرة">القاهرة</option>
+                                <option value="الجيزة">الجيزة</option>
+                                <option value="الإسكندرية">الإسكندرية</option>
+                                <option value="المنصورة">المنصورة</option>
+                                <option value="طنطا">طنطا</option>
+                                <option value="المنيا">المنيا</option>
+                                <option value="أسيوط">أسيوط</option>
+                                <option value="سوهاج">سوهاج</option>
+                                <option value="أخرى">مدينة أخرى</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="area">📍 المنطقة *</label>
+                            <input type="text" id="area" required placeholder="اسم الحي أو المنطقة">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">⏰ الوقت المناسب *</label>
+                            <select id="time" required>
+                                <option value="">-- اختر الوقت --</option>
+                                <option value="9am-12pm">⏰ 9 صباحاً - 12 ظهراً</option>
+                                <option value="12pm-3pm">⏰ 12 ظهراً - 3 عصراً</option>
+                                <option value="3pm-6pm">⏰ 3 عصراً - 6 مساءً</option>
+                                <option value="6pm-9pm">⏰ 6 مساءً - 9 مساءً</option>
+                                <option value="أي وقت">⏰ أي وقت مناسب</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="address">🏠 العنوان بالتفصيل *</label>
+                        <textarea id="address" required rows="3" placeholder="الشارع - المبنى - الشقة - أقرب علامة مميزة"></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="problem">📝 وصف المشكلة (اختياري)</label>
+                        <textarea id="problem" rows="3" placeholder="اشرح المشكلة بالتفصيل..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">
+                            📤 إرسال طلب الخدمة
+                        </button>
+                        <button type="button" class="whatsapp-btn" onclick="openWhatsApp()">
+                            💬 طلب عبر واتساب
+                        </button>
+                    </div>
+
+                    <div class="form-note">
+                        <p>📌 ملاحظة: سعر الكشف الأولي 50 جنيهاً فقط</p>
+                        <p>✅ سنتصل بك خلال 30 دقيقة لتأكيد طلبك</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- اتصل بنا -->
+        <section class="contact-section" id="contact">
+            <h2 class="section-title">📞 اتصل بنا</h2>
+            <div class="contact-grid">
+                <!-- معلومات الاتصال -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>الهاتف</h4>
+                            <p>0123-456-7890</p>
+                            <p>0109-876-5432</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@صلحلي.com</p>
+                            <p>support@صلحلي.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div class="contact-details">
+                            <h4>ساعات العمل</h4>
+                            <p>24 ساعة / 7 أيام</p>
+                            <p>خدمة طوارئ متاحة</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>العنوان</h4>
+                            <p>شارع الصيانة، الحي التجاري</p>
+                            <p>القاهرة، مصر</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- خريطة وهمية -->
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <div class="map-icon">🗺️</div>
+                        <h4>نغطي كل أنحاء القاهرة الكبرى</h4>
+                        <p>نقدم خدماتنا في:</p>
+                        <ul class="coverage-list">
+                            <li>📍 القاهرة والمحافظات</li>
+                            <li>📍 الجيزة و6 أكتوبر</li>
+                            <li>📍 الشيخ زايد والعاصمة الإدارية</li>
+                            <li>📍 التجمع والمقطم</li>
+                            <li>📍 المعادي وحلوان</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الفوتر -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🔧</span>
+                    <span class="logo-text">صلحلي</span>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home">الرئيسية</a>
+                    <a href="#services">خدماتنا</a>
+                    <a href="#order">طلب خدمة</a>
+                    <a href="#contact">اتصل بنا</a>
+                    <a href="admin.html">لوحة التحكم</a>
+                </div>
+                
+                <div class="footer-social">
+                    <span>تابعنا:</span>
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📸</a>
+                    <a href="#" class="social-link">🐦</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> صلحلي - جميع الحقوق محفوظة</p>
+                <p>تصميم وتطوير: فريق صلحلي</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- أزرار عائمة -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/201234567890" target="_blank" class="floating-btn whatsapp-btn-float" title="تواصل على واتساب">
+            💬
+        </a>
+        <button class="floating-btn phone-btn-float" onclick="callPhone()" title="اتصل بنا">
+            📞
+        </button>
+        <button class="floating-btn scroll-top" onclick="scrollToTop()" title="انتقل للأعلى">
+            ⬆️
+        </button>
+    </div>
+
+    <!-- ربط ملف JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
